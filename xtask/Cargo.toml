@@ -26,8 +26,8 @@ serde = { version = "1.0.228", features = ["derive"] }
 brush-shell = { version = "^0.3.0", path = "../brush-shell", features = [
     "schema",
 ] }
-clap = { version = "4.6.0", features = ["derive"] }
-clap_complete = "4.6.0"
+clap = { version = "4.6.1", features = ["derive"] }
+clap_complete = "4.6.3"
 clap_mangen = "0.3.0"
 clap-markdown = "0.1.5"
 schemars = "1.2.1"
