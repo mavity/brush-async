@@ -133,7 +133,7 @@ brush-parser = { version = "^0.3.0", path = "../brush-parser" }
 cfg-if = "1.0.4"
 chrono = "0.4.44"
 clap = { version = "4.6.0", features = ["derive", "wrap_help"] }
-fancy-regex = "0.17.0"
+fancy-regex = "0.18.0"
 futures = "0.3.32"
 itertools = "0.14.0"
 strum = "0.28.0"
@@ -154,7 +154,7 @@ tokio = { version = "1.50.0", features = [
     "signal",
     "sync",
 ] }
-uucore = { version = "0.8.0", default-features = false, features = ["format"] }
+uucore = { version = "0.9.0", default-features = false, features = ["format"] }
 
 [target.'cfg(unix)'.dependencies]
 nix = { version = "0.31.2", features = [
